@@ -1,0 +1,2 @@
+import './style.css';
+document.getElementById('btn').onclick=()=>{ const c = ()=>Math.floor(Math.random()*16777215).toString(16).padStart(6,'0'); document.getElementById('res').innerHTML = '<div style="flex:1;background:#'+c()+'"></div><div style="flex:1;background:#'+c()+'"></div><div style="flex:1;background:#'+c()+'"></div><div style="flex:1;background:#'+c()+'"></div>'; }
